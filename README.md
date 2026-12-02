@@ -13,6 +13,10 @@ This is a better tutorial on how to setup Sonic 2 Absolute on macOS
 ## Setting up a Windows VM
 First, open UTM and follow the instructions below:
 
+1. Click on the "+" button on the top of the window.
+2. Click on Virtualize, then click on Windows.
+3. In the "Windows" section, you will need to have an ISO image
+
 
 ## Step 2: Creating a Windows VM
 Now, once you did the steps above, open UTM and create a Windows virtual machine.
