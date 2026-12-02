@@ -2,18 +2,17 @@
 This is a better tutorial on how to setup Sonic 2 Absolute on macOS
 
 ## Prerequisites
--UTM: https://getutm.app/
+* [UTM](https://getutm.app)
 
--Your legally obtained Data.rsdk of Sonic 2 (2013)
+* Your legally obtained Data.rsdk of Sonic 1 or 2 (2013)
 
--The macOS port of Sonic 2 Absolute: https://github.com/Sappharad/Sonic-1-2-2013-Decompilation/releases/tag/v1.3.0-foreverNov2023
+* [The macOS port of S1F and S2A](https://github.com/Sappharad/Sonic-1-2-2013-Decompilation/releases/tag/v1.3.3-rsdkv4-plus-nov2026)
 
--The S2A Setup folder: https://teamforeveronline.wixsite.com/home/sonic-2-absolute
+* [The S2A or S1F installer](https://teamforeverdev.github.io/projects.html)
 
-## Step 1: Setting up Sonic 2 Absolute
-First, you need to extract the setup folder and move the Data.rsdk to the setup folder.
+## Setting up a Windows VM
+First, open UTM and follow the instructions below:
 
-Now, **make sure the setup folder stays in your Downloads folder do not move it anywhere else until I say so.**
 
 ## Step 2: Creating a Windows VM
 Now, once you did the steps above, open UTM and create a Windows virtual machine.
