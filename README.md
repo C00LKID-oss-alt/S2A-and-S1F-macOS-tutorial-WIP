@@ -2,45 +2,50 @@
 This is a better tutorial on how to setup Sonic 2 Absolute on macOS
 
 ## Prerequisites
-* [UTM](https://getutm.app)
+* [UTM](https://getutm.app) or [Parallels Desktop](https://www.parallels.com/fr/products/desktop/?utm_medium=cpc&utm_source=google&utm_term=parallels%20desktop&utm_content=kwd-1272122968&utm_id=43693326&extensionid=&matchtype=e&device=c&devicemodel=&creative=670225888732&network=g&placement=&x-source=ppc-ggl&campaign_name=PDfM-B-FR-PS-Consolidated&gad_source=1&gad_campaignid=43693326&gbraid=0AAAAAD-bykCwqcvlK76BfIjK9DQY5x6uJ&gclid=Cj0KCQiAw8TYBhCLARIsAORGCx6nLuEkKGDz8UsYT4c-y8EMtNMA-DMfSK1DOVyuWwIjmWaj_G9fKQ8aAt8FEALw_wcB)
 
 * Your legally obtained Data.rsdk of Sonic 1 or 2 (2013)
 
-* [The macOS port of S1F and S2A](https://github.com/Sappharad/Sonic-1-2-2013-Decompilation/releases/tag/v1.3.3-rsdkv4-plus-nov2026)
+* [The macOS port of S1F and S2A](https://github.com/Sappharad/Sonic-1-2-2013-Decompilation/releases/tag/v1.3.3-rsdkv4-plus-dec2026)
 
-* [The S2A or S1F installer](https://teamforeverdev.github.io/projects.html)
+## Getting ISO image (UTM ONLY)
+1. Download **CrystalFetch from the Apple Store**.
+2. Then select these options:
+* **Version** = **Windows 11**
+* **Build** = **Latest**
+* **Architecture** = Apple Silicon or Intel (Depends on what Mac you're on).
+* **Language** = (Whatever language you want).
+* **Edition** = (Leave it blank).
+3. Now click **"Download..."** and wait for a bit.
+4. Then if it asks you to move it somewhere, choose your **"Downloads" folder**.
 
-## Setting up a Windows VM
-First, open UTM and follow the instructions below:
+Now you have an **ISO image file**!
 
-1. Click on the "+" button on the top of the window.
-2. Click on Virtualize, then click on Windows.
-3. In the "Windows" section, you will need to have an ISO image
+## Creating a Windows VM
+### <ins>UTM:</ins>
+1. Open UTM and click on the "+" button.
+2. Click on "**Virtualize**" and select "**Windows**".
+3. Go to the "**Windows**" section and select these options:
+* **Install Windows 10 or higher**: ✅ **(ticked)**
+* **Boot ISO image**: (select the **ISO image** in your Downloads folder)
+* **Install drivers and SPICE tools**: ✅ **(ticked)**
+4. Now continue until the "**Shared Directory**" section and choose these options:
+* **Path**: "**Downloads Folder**"
+* **Share is read only**: ❌ **(unticked)**
+5. Now continue all the way to the end and finish.
 
+> ### To setup Windows in the VM, watch this [video](https://youtu.be/3W-Dm12UiRQ).
 
-## Step 2: Creating a Windows VM
-Now, once you did the steps above, open UTM and create a Windows virtual machine.
+### <ins>Parallels Desktop:</ins>
+Unlike UTM, for this one, you **do not need an ISO image** or configure it.
 
-Choose Virtualize, then after go to the "Windows" section and tick **"Install Windows 10 or higher" and "Install drivers and SPICE tools"** if not ticked.
+All you need to do, is to follow the instructions [here](https://www.parallels.com/products/desktop/welcome/?tailored_ux=1). 
 
-After, **continue to the "Shared Directory" and select your Downloads folder and untick "Share is read only" if ticked.**
+## Installing S1F and S2A
+### <ins>UTM:</ins>
+1. Get the installers from [here](https://teamforeverdev.github.io/projects.html)
+2. 
 
-Now i am not going to tell you how to set it up but you can watch this video right to set one up here: https://youtu.be/3W-Dm12UiRQ
-
-## Step 3: Running the setup
-Ok, after setting up your Windows VM, log into your Windows account and open File Explorer.
-
-Scroll to "This PC" on the sidebar and select it. 
-
-Then you should see many drives and one called "Network Drive (Z:)" click on it and it should show your Downloads folder from your Mac that you shared to the Windows VM.
-
-Then you should see the S2A setup folder.
-
-Go inside the folder and run "S2A Setup.bat" by clicking on it two times.
-
-The process might take a while but I will assume that you're very patient, somehow...
-
-The results will be the Data, Scripts and Mods folders along with other files appearing in the setup folder.
 
 ## Step 4: Setting up the RSDKv4 Engine for Sonic 2 Absolute
 This step will be the last step of setting up Sonic 2 Absolute.
